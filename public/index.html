@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1:4 Demultiplexer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>1:4 DEMULTIPLEXER</h1>
+    <p>Digital Electronics</p>
+</header>
+
+<main>
+
+<section class="card">
+    <h2>Demultiplexer Simulator</h2> 
+
+    <label>Input D</label>
+    <select id="d">
+        <option value="0">0</option>
+        <option value="1">1</option>
+    </select>
+
+    <label>Select Line S1</label>
+    <select id="s1">
+        <option value="0">0</option>
+        <option value="1">1</option>
+    </select>
+
+    <label>Select Line S0</label>
+    <select id="s0">
+        <option value="0">0</option>
+        <option value="1">1</option>
+    </select>
+
+    <button id="calculate">Calculate Output</button>
+
+    <h3>Output Results</h3>
+
+    <div class="outputs">
+        <div id="y0">Y0 = 0</div>
+        <div id="y1">Y1 = 0</div>
+        <div id="y2">Y2 = 0</div>
+        <div id="y3">Y3 = 0</div>
+    </div>
+
+    <p id="status">Waiting for input...</p>
+</section>
+
+<section class="card">
+    <h2>About Demultiplexer</h2>
+    <p>
+        A Demultiplexer is a digital circuit that takes
+        one input and distributes it to one of multiple
+        output lines.
+    </p>
+    <p>
+        A 1:4 Demultiplexer has one input,
+        two select lines and four outputs.
+    </p>
+</section>
+
+<section class="card">
+    <h2>Truth Table</h2>
+
+    <table>
+        <tr>
+            <th>S1</th>
+            <th>S0</th>
+            <th>Selected Output</th>
+        </tr>
+        <tr><td>0</td><td>0</td><td>Y0</td></tr>
+        <tr><td>0</td><td>1</td><td>Y1</td></tr>
+        <tr><td>1</td><td>0</td><td>Y2</td></tr>
+        <tr><td>1</td><td>1</td><td>Y3</td></tr>
+    </table>
+</section>
+
+<section class="card">
+    <h2>Applications</h2>
+    <ul>
+        <li>Data distribution</li>
+        <li>Communication systems</li>
+        <li>Digital circuits</li>
+        <li>Memory selection</li>
+    </ul>
+</section>
+
+<section class="card">
+    <h2>Conclusion</h2>
+    <p>
+        This project demonstrates the working of a
+        1:4 Demultiplexer using C programming and a
+        web-based interface.
+    </p>
+</section>
+
+</main>
+
+<footer>1:4 DEMULTIPLEXER |</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
